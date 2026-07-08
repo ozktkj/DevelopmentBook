@@ -1,0 +1,63 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="'Hiragino Sans', 'Meiryo', sans-serif">
+
+  <!-- Background -->
+  <rect width="720" height="300" fill="#f8f9fa" rx="12"/>
+
+  <!-- Client Box -->
+  <rect x="40" y="60" width="200" height="180" fill="#ffffff" stroke="#4A90D9" stroke-width="2" rx="10"/>
+  <rect x="40" y="60" width="200" height="36" fill="#4A90D9" rx="10"/>
+  <rect x="40" y="84" width="200" height="12" fill="#4A90D9"/>
+  <text x="140" y="83" text-anchor="middle" fill="white" font-size="14" font-weight="bold">あなたのPC</text>
+  <text x="140" y="100" text-anchor="middle" fill="#555" font-size="12">（クライアント）</text>
+
+  <!-- Browser icon area -->
+  <rect x="65" y="115" width="150" height="100" fill="#e8f4fd" rx="6" stroke="#cce0f5" stroke-width="1"/>
+  <rect x="65" y="115" width="150" height="22" fill="#cce0f5" rx="6"/>
+  <rect x="65" y="126" width="150" height="11" fill="#cce0f5"/>
+  <circle cx="79" cy="126" r="5" fill="#f87171"/>
+  <circle cx="94" cy="126" r="5" fill="#fbbf24"/>
+  <circle cx="109" cy="126" r="5" fill="#34d399"/>
+  <rect x="118" y="120" width="85" height="12" fill="white" rx="3"/>
+  <text x="140" y="175" text-anchor="middle" fill="#4A90D9" font-size="13" font-weight="bold">ブラウザ</text>
+  <text x="140" y="195" text-anchor="middle" fill="#666" font-size="11">URLを入力して</text>
+  <text x="140" y="210" text-anchor="middle" fill="#666" font-size="11">ページを表示する</text>
+
+  <!-- Server Box -->
+  <rect x="480" y="60" width="200" height="180" fill="#ffffff" stroke="#5cb85c" stroke-width="2" rx="10"/>
+  <rect x="480" y="60" width="200" height="36" fill="#5cb85c" rx="10"/>
+  <rect x="480" y="84" width="200" height="12" fill="#5cb85c"/>
+  <text x="580" y="83" text-anchor="middle" fill="white" font-size="14" font-weight="bold">サーバー</text>
+  <text x="580" y="100" text-anchor="middle" fill="#555" font-size="12">（Flask アプリ）</text>
+
+  <!-- Server icon area -->
+  <rect x="505" y="115" width="150" height="100" fill="#f0faf0" rx="6" stroke="#c3e6c3" stroke-width="1"/>
+  <rect x="520" y="130" width="120" height="16" fill="#c3e6c3" rx="3"/>
+  <rect x="520" y="152" width="120" height="16" fill="#c3e6c3" rx="3"/>
+  <rect x="520" y="174" width="120" height="16" fill="#c3e6c3" rx="3"/>
+  <text x="580" y="141" text-anchor="middle" fill="#2d6a2d" font-size="11">ルーティング処理</text>
+  <text x="580" y="163" text-anchor="middle" fill="#2d6a2d" font-size="11">データベース操作</text>
+  <text x="580" y="185" text-anchor="middle" fill="#2d6a2d" font-size="11">HTML生成（Jinja2）</text>
+
+  <!-- Arrow 1: Request -->
+  <defs>
+    <marker id="arrowRight" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e67e22"/>
+    </marker>
+    <marker id="arrowLeft" markerWidth="10" markerHeight="7" refX="1" refY="3.5" orient="auto">
+      <polygon points="10 0, 0 3.5, 10 7" fill="#8e44ad"/>
+    </marker>
+  </defs>
+
+  <line x1="245" y1="135" x2="475" y2="135" stroke="#e67e22" stroke-width="2.5" marker-end="url(#arrowRight)" stroke-dasharray="6,3"/>
+  <rect x="300" y="112" width="120" height="22" fill="#fff3e0" rx="4" stroke="#e67e22" stroke-width="1"/>
+  <text x="360" y="127" text-anchor="middle" fill="#e67e22" font-size="12" font-weight="bold">① リクエスト（GET/POST）</text>
+
+  <!-- Arrow 2: Response -->
+  <line x1="475" y1="165" x2="245" y2="165" stroke="#8e44ad" stroke-width="2.5" marker-end="url(#arrowLeft)" stroke-dasharray="6,3"/>
+  <rect x="300" y="168" width="120" height="22" fill="#f5eeff" rx="4" stroke="#8e44ad" stroke-width="1"/>
+  <text x="360" y="183" text-anchor="middle" fill="#8e44ad" font-size="12" font-weight="bold">② レスポンス（HTML）</text>
+
+  <!-- Internet cloud label -->
+  <text x="360" y="260" text-anchor="middle" fill="#999" font-size="11">インターネット（HTTP通信）</text>
+
+</svg>

@@ -1,0 +1,64 @@
+<svg viewBox="0 0 680 280" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif">
+  <defs>
+    <marker id="arr2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+    <marker id="arr2r" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="10 0, 0 3.5, 10 7" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="280" fill="#f8fafc" rx="12"/>
+
+  <!-- Browser box -->
+  <rect x="20" y="80" width="120" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="80" width="120" height="28" rx="8" fill="#3b82f6"/>
+  <rect x="20" y="96" width="120" height="12" fill="#3b82f6"/>
+  <text x="80" y="99" text-anchor="middle" fill="white" font-size="11" font-weight="bold">ブラウザ</text>
+  <text x="80" y="130" text-anchor="middle" fill="#1e3a5f" font-size="11">(Chrome)</text>
+  <rect x="34" y="142" width="92" height="44" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="80" y="160" text-anchor="middle" fill="#64748b" font-size="9">HTML表示</text>
+  <text x="80" y="176" text-anchor="middle" fill="#64748b" font-size="9">フォーム入力</text>
+
+  <!-- HTTP arrows -->
+  <line x1="140" y1="125" x2="200" y2="125" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <text x="170" y="118" text-anchor="middle" fill="#475569" font-size="10">HTTPリクエスト</text>
+  <line x1="200" y1="155" x2="140" y2="155" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <text x="170" y="172" text-anchor="middle" fill="#475569" font-size="10">HTMLレスポンス</text>
+
+  <!-- Flask app box -->
+  <rect x="200" y="40" width="280" height="200" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="200" y="40" width="280" height="28" rx="8" fill="#16a34a"/>
+  <rect x="200" y="56" width="280" height="12" fill="#16a34a"/>
+  <text x="340" y="59" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Flask アプリ</text>
+
+  <!-- app.py box -->
+  <rect x="214" y="80" width="118" height="70" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+  <text x="273" y="100" text-anchor="middle" fill="#166534" font-size="11" font-weight="bold">app.py</text>
+  <text x="273" y="118" text-anchor="middle" fill="#166534" font-size="10">ルーティング</text>
+  <text x="273" y="134" text-anchor="middle" fill="#166534" font-size="10">バリデーション</text>
+
+  <!-- models.py box -->
+  <rect x="348" y="80" width="118" height="70" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+  <text x="407" y="100" text-anchor="middle" fill="#166534" font-size="11" font-weight="bold">models.py</text>
+  <text x="407" y="118" text-anchor="middle" fill="#166534" font-size="10">Memo クラス</text>
+  <text x="407" y="134" text-anchor="middle" fill="#166534" font-size="10">SQLAlchemy</text>
+
+  <!-- templates box -->
+  <rect x="214" y="168" width="252" height="52" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+  <text x="340" y="189" text-anchor="middle" fill="#166534" font-size="11" font-weight="bold">templates/</text>
+  <text x="340" y="207" text-anchor="middle" fill="#166534" font-size="10">Jinja2 テンプレート（HTML）</text>
+
+  <!-- SQLAlchemy arrow -->
+  <line x1="466" y1="115" x2="526" y2="115" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <text x="496" y="108" text-anchor="middle" fill="#475569" font-size="9">SQLAlchemy</text>
+
+  <!-- SQLite box -->
+  <rect x="526" y="70" width="134" height="110" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="526" y="70" width="134" height="28" rx="8" fill="#d97706"/>
+  <rect x="526" y="86" width="134" height="12" fill="#d97706"/>
+  <text x="593" y="89" text-anchor="middle" fill="white" font-size="12" font-weight="bold">SQLite3</text>
+  <text x="593" y="125" text-anchor="middle" fill="#92400e" font-size="11">memo.db</text>
+  <rect x="540" y="138" width="106" height="30" rx="4" fill="#fde68a" stroke="#fcd34d" stroke-width="1"/>
+  <text x="593" y="155" text-anchor="middle" fill="#78350f" font-size="10">memo テーブル</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif">
+
+  <!-- Background -->
+  <rect width="720" height="400" fill="#f8f9fa" rx="12"/>
+
+  <!-- V lines -->
+  <!-- Left arm (going down-right) -->
+  <line x1="60" y1="60" x2="360" y2="340" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="none"/>
+  <!-- Right arm (going up-right) -->
+  <line x1="360" y1="340" x2="660" y2="60" stroke="#94a3b8" stroke-width="2.5"/>
+
+  <!-- Horizontal dashed arrows connecting phases -->
+  <!-- 要件定義 ↔ 受け入れテスト -->
+  <line x1="120" y1="80" x2="600" y2="80" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <polygon points="600,80 592,75 592,85" fill="#6366f1"/>
+  <polygon points="120,80 128,75 128,85" fill="#6366f1"/>
+
+  <!-- 基本設計 ↔ 結合テスト -->
+  <line x1="200" y1="170" x2="520" y2="170" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <polygon points="520,170 512,165 512,175" fill="#6366f1"/>
+  <polygon points="200,170 208,165 208,175" fill="#6366f1"/>
+
+  <!-- 詳細設計 ↔ 単体テスト -->
+  <line x1="280" y1="255" x2="440" y2="255" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <polygon points="440,255 432,250 432,260" fill="#6366f1"/>
+  <polygon points="280,255 288,250 288,260" fill="#6366f1"/>
+
+  <!-- Left side nodes -->
+  <!-- 要件定義 -->
+  <circle cx="90" cy="80" r="26" fill="#4f46e5" opacity="0.9"/>
+  <text x="90" y="76" text-anchor="middle" fill="white" font-size="11" font-weight="bold">要件</text>
+  <text x="90" y="90" text-anchor="middle" fill="white" font-size="11" font-weight="bold">定義</text>
+
+  <!-- 基本設計 -->
+  <circle cx="178" cy="170" r="26" fill="#0284c7" opacity="0.9"/>
+  <text x="178" y="166" text-anchor="middle" fill="white" font-size="11" font-weight="bold">基本</text>
+  <text x="178" y="180" text-anchor="middle" fill="white" font-size="11" font-weight="bold">設計</text>
+
+  <!-- 詳細設計 -->
+  <circle cx="264" cy="255" r="26" fill="#0891b2" opacity="0.9"/>
+  <text x="264" y="251" text-anchor="middle" fill="white" font-size="11" font-weight="bold">詳細</text>
+  <text x="264" y="265" text-anchor="middle" fill="white" font-size="11" font-weight="bold">設計</text>
+
+  <!-- Bottom node -->
+  <!-- 実装 -->
+  <rect x="300" y="318" width="120" height="44" rx="8" fill="#334155"/>
+  <text x="360" y="337" text-anchor="middle" fill="white" font-size="12" font-weight="bold">実装</text>
+  <text x="360" y="353" text-anchor="middle" fill="#cbd5e1" font-size="10">（コーディング）</text>
+
+  <!-- Right side nodes -->
+  <!-- 単体テスト -->
+  <circle cx="456" cy="255" r="26" fill="#059669" opacity="0.9"/>
+  <text x="456" y="251" text-anchor="middle" fill="white" font-size="11" font-weight="bold">単体</text>
+  <text x="456" y="265" text-anchor="middle" fill="white" font-size="11" font-weight="bold">テスト</text>
+
+  <!-- 結合テスト -->
+  <circle cx="542" cy="170" r="26" fill="#16a34a" opacity="0.9"/>
+  <text x="542" y="166" text-anchor="middle" fill="white" font-size="11" font-weight="bold">結合</text>
+  <text x="542" y="180" text-anchor="middle" fill="white" font-size="11" font-weight="bold">テスト</text>
+
+  <!-- 受け入れテスト -->
+  <circle cx="630" cy="80" r="26" fill="#15803d" opacity="0.9"/>
+  <text x="630" y="71" text-anchor="middle" fill="white" font-size="10" font-weight="bold">受け入れ</text>
+  <text x="630" y="83" text-anchor="middle" fill="white" font-size="10" font-weight="bold">テスト</text>
+
+  <!-- Direction arrows on V arms -->
+  <!-- Left arm arrow (downward) -->
+  <polygon points="310,305 302,293 318,293" fill="#94a3b8"/>
+  <!-- Right arm arrow (upward) -->
+  <polygon points="410,305 402,317 418,317" fill="#94a3b8"/>
+
+  <!-- Legend -->
+  <line x1="240" y1="385" x2="270" y2="385" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="278" y="389" fill="#64748b" font-size="11">対応するテストフェーズ</text>
+
+</svg>

@@ -1,0 +1,58 @@
+<svg viewBox="0 0 580 430" width="500" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif">
+
+  <defs>
+    <marker id="arrow-black" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#5aa8c0"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="580" height="430" fill="white" rx="12"/>
+
+  <!-- Diagonal arrow -->
+  <line x1="28" y1="42" x2="158" y2="392" stroke="#333" stroke-width="3" marker-end="url(#arrow-black)"/>
+
+  <!-- Diagonal labels -->
+  <text x="12" y="34" fill="#333" font-size="13" font-weight="bold">上流工程</text>
+  <text x="133" y="422" fill="#333" font-size="13" font-weight="bold">下流工程</text>
+
+  <!-- Box 1: 要件定義 -->
+  <rect x="130" y="20" width="130" height="45" rx="8" fill="#b3d9e8" stroke="#5aa8c0" stroke-width="1.5"/>
+  <text x="195" y="48" text-anchor="middle" fill="#1a5f78" font-size="14" font-weight="bold">要件定義</text>
+
+  <!-- Box 2: 基本設計 -->
+  <rect x="190" y="87" width="130" height="45" rx="8" fill="#b3d9e8" stroke="#5aa8c0" stroke-width="1.5"/>
+  <text x="255" y="115" text-anchor="middle" fill="#1a5f78" font-size="14" font-weight="bold">基本設計</text>
+
+  <!-- Box 3: 詳細設計 -->
+  <rect x="250" y="154" width="130" height="45" rx="8" fill="#b3d9e8" stroke="#5aa8c0" stroke-width="1.5"/>
+  <text x="315" y="182" text-anchor="middle" fill="#1a5f78" font-size="14" font-weight="bold">詳細設計</text>
+
+  <!-- Box 4: 実装 -->
+  <rect x="310" y="221" width="130" height="45" rx="8" fill="#b3d9e8" stroke="#5aa8c0" stroke-width="1.5"/>
+  <text x="375" y="249" text-anchor="middle" fill="#1a5f78" font-size="14" font-weight="bold">実装</text>
+
+  <!-- Box 5: テスト -->
+  <rect x="370" y="288" width="130" height="45" rx="8" fill="#b3d9e8" stroke="#5aa8c0" stroke-width="1.5"/>
+  <text x="435" y="316" text-anchor="middle" fill="#1a5f78" font-size="14" font-weight="bold">テスト</text>
+
+  <!-- Box 6: 運用・保守 -->
+  <rect x="430" y="355" width="130" height="45" rx="8" fill="#b3d9e8" stroke="#5aa8c0" stroke-width="1.5"/>
+  <text x="495" y="383" text-anchor="middle" fill="#1a5f78" font-size="14" font-weight="bold">運用・保守</text>
+
+  <!-- Arrows between boxes -->
+  <!-- Box1 right-center → Box2 left-center -->
+  <path d="M 260 42 C 265 75 185 80 190 109" fill="none" stroke="#5aa8c0" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+  <!-- Box2 right-center → Box3 left-center -->
+  <path d="M 320 109 C 325 142 245 147 250 176" fill="none" stroke="#5aa8c0" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+  <!-- Box3 right-center → Box4 left-center -->
+  <path d="M 380 176 C 385 209 305 214 310 243" fill="none" stroke="#5aa8c0" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+  <!-- Box4 right-center → Box5 left-center -->
+  <path d="M 440 243 C 445 276 365 281 370 310" fill="none" stroke="#5aa8c0" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+  <!-- Box5 right-center → Box6 left-center -->
+  <path d="M 500 310 C 505 343 425 348 430 377" fill="none" stroke="#5aa8c0" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+
+</svg>

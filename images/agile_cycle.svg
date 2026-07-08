@@ -1,0 +1,51 @@
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif">
+
+  <!-- Background -->
+  <rect width="720" height="270" fill="#f8f9fa" rx="12"/>
+
+  <!-- Iteration boundary box -->
+  <rect x="44" y="55" width="536" height="100" rx="10" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="312" y="52" text-anchor="middle" fill="#94a3b8" font-size="11">1イテレーション（1〜2週間）</text>
+
+  <!-- 計画 -->
+  <rect x="60" y="75" width="110" height="50" rx="8" fill="#4f46e5"/>
+  <text x="115" y="106" text-anchor="middle" fill="white" font-size="14" font-weight="bold">計画</text>
+
+  <!-- → -->
+  <line x1="170" y1="100" x2="193" y2="100" stroke="#94a3b8" stroke-width="2"/>
+  <polygon points="193,100 185,95 185,105" fill="#94a3b8"/>
+
+  <!-- 設計 -->
+  <rect x="195" y="75" width="110" height="50" rx="8" fill="#0284c7"/>
+  <text x="250" y="106" text-anchor="middle" fill="white" font-size="14" font-weight="bold">設計</text>
+
+  <!-- → -->
+  <line x1="305" y1="100" x2="328" y2="100" stroke="#94a3b8" stroke-width="2"/>
+  <polygon points="328,100 320,95 320,105" fill="#94a3b8"/>
+
+  <!-- 実装 -->
+  <rect x="330" y="75" width="110" height="50" rx="8" fill="#0891b2"/>
+  <text x="385" y="106" text-anchor="middle" fill="white" font-size="14" font-weight="bold">実装</text>
+
+  <!-- → -->
+  <line x1="440" y1="100" x2="463" y2="100" stroke="#94a3b8" stroke-width="2"/>
+  <polygon points="463,100 455,95 455,105" fill="#94a3b8"/>
+
+  <!-- テスト -->
+  <rect x="465" y="75" width="110" height="50" rx="8" fill="#059669"/>
+  <text x="520" y="106" text-anchor="middle" fill="white" font-size="14" font-weight="bold">テスト</text>
+
+  <!-- Feedback loop: テスト → 計画 (curve below) -->
+  <path d="M 520 125 Q 520 195 312 195 Q 115 195 115 125" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="7,4"/>
+  <polygon points="115,125 108,135 122,133" fill="#6366f1"/>
+  <text x="312" y="218" text-anchor="middle" fill="#6366f1" font-size="12" font-weight="bold">繰り返す</text>
+
+  <!-- → リリース -->
+  <line x1="575" y1="100" x2="618" y2="100" stroke="#15803d" stroke-width="2.5"/>
+  <polygon points="618,100 610,95 610,105" fill="#15803d"/>
+
+  <!-- リリース -->
+  <rect x="620" y="75" width="80" height="50" rx="8" fill="#15803d"/>
+  <text x="660" y="106" text-anchor="middle" fill="white" font-size="14" font-weight="bold">リリース</text>
+
+</svg>
