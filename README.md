@@ -79,7 +79,7 @@
 | flask | 3.1 以上 |
 | sqlalchemy | 2.0 以上 |
 | pip | Python に同梱 |
-| VSCode | エディタ（推奨） |
+| VSCode or Zed | エディタ（推奨） |
 
 仮想環境の使用を前提とします
 
