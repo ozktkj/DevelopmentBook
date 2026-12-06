@@ -12,7 +12,7 @@
   <text x="85" y="31" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="bold">ブラウザ</text>
 
   <rect x="370" y="10" width="162" height="32" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
-  <text x="451" y="31" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="bold">サーバー（Flask）</text>
+  <text x="451" y="31" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="bold">サーバー（Django）</text>
 
   <!-- Lifelines -->
   <line x1="85" y1="42" x2="85" y2="308" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
@@ -32,7 +32,7 @@
 
   <!-- 3: POST /memo/new → -->
   <line x1="85" y1="160" x2="445" y2="160" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr)"/>
-  <text x="268" y="153" text-anchor="middle" fill="#1d4ed8" font-size="12">POST /memo/new</text>
+  <text x="268" y="153" text-anchor="middle" fill="#1d4ed8" font-size="12">POST /memo/new/</text>
 
   <!-- 4: ← 302 Found -->
   <line x1="451" y1="192" x2="91" y2="192" stroke="#475569" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr)"/>

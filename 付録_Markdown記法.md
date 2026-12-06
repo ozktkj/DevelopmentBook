@@ -90,7 +90,7 @@ def hello():
 ## インラインコード
 
 ```markdown
-`flask` や `app.py` のようにバッククォート1つで囲む
+`django` や `views.py` のようにバッククォート1つで囲む
 ```
 
 ---

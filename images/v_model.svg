@@ -10,7 +10,7 @@
   <line x1="360" y1="340" x2="660" y2="60" stroke="#94a3b8" stroke-width="2.5"/>
 
   <!-- Horizontal dashed arrows connecting phases -->
-  <!-- 要件定義 ↔ 受け入れテスト -->
+  <!-- 要件定義 ↔ システムテスト -->
   <line x1="120" y1="80" x2="600" y2="80" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="6,4"/>
   <polygon points="600,80 592,75 592,85" fill="#6366f1"/>
   <polygon points="120,80 128,75 128,85" fill="#6366f1"/>
@@ -58,9 +58,9 @@
   <text x="542" y="166" text-anchor="middle" fill="white" font-size="11" font-weight="bold">結合</text>
   <text x="542" y="180" text-anchor="middle" fill="white" font-size="11" font-weight="bold">テスト</text>
 
-  <!-- 受け入れテスト -->
+  <!-- システムテスト -->
   <circle cx="630" cy="80" r="26" fill="#15803d" opacity="0.9"/>
-  <text x="630" y="71" text-anchor="middle" fill="white" font-size="10" font-weight="bold">受け入れ</text>
+  <text x="630" y="71" text-anchor="middle" fill="white" font-size="10" font-weight="bold">システム</text>
   <text x="630" y="83" text-anchor="middle" fill="white" font-size="10" font-weight="bold">テスト</text>
 
   <!-- Direction arrows on V arms -->

@@ -14,7 +14,7 @@
   <text x="97" y="73" text-anchor="middle" fill="white" font-size="13" font-weight="bold">ブラウザ</text>
 
   <rect x="585" y="52" width="155" height="32" fill="#5cb85c" rx="7"/>
-  <text x="662" y="73" text-anchor="middle" fill="white" font-size="13" font-weight="bold">サーバー（Flask）</text>
+  <text x="662" y="73" text-anchor="middle" fill="white" font-size="13" font-weight="bold">サーバー（Django）</text>
 
   <!-- Lifelines -->
   <line x1="97"  y1="84" x2="97"  y2="545" stroke="#4A90D9" stroke-width="1.2" stroke-dasharray="5,4"/>
@@ -22,20 +22,20 @@
 
   <!-- STEP 1: POST -->
   <rect x="20"  y="100" width="155" height="46" fill="white" rx="7" stroke="#4A90D9" stroke-width="1.5"/>
-  <text x="97"  y="120" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">「計算する」ボタン</text>
+  <text x="97"  y="120" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">「保存」ボタン</text>
   <text x="97"  y="137" text-anchor="middle" fill="#666" font-size="10">フォームを送信する</text>
 
   <rect x="585" y="100" width="155" height="46" fill="white" rx="7" stroke="#5cb85c" stroke-width="1.5"/>
   <text x="662" y="120" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">POSTを受け取る</text>
-  <text x="662" y="137" text-anchor="middle" fill="#666" font-size="10">3500÷4=875円 を計算</text>
+  <text x="662" y="137" text-anchor="middle" fill="#666" font-size="10">メモを DB に保存する</text>
 
   <!-- Arrow POST → (left to right) -->
   <line x1="177" y1="123" x2="580" y2="123" stroke="#e67e22" stroke-width="2.5" marker-end="url(#arr)"/>
   <text x="280" y="116" text-anchor="middle" fill="#e67e22" font-size="10" font-weight="bold">→ リクエスト</text>
 
   <rect x="200" y="152" width="360" height="38" fill="#fff3e0" rx="6" stroke="#e67e22" stroke-width="1.2"/>
-  <text x="380" y="167" text-anchor="middle" fill="#e67e22" font-size="10" font-weight="bold">POST /calculate HTTP/1.1</text>
-  <text x="380" y="182" text-anchor="middle" fill="#c2410c" font-size="10">Body: total=3500 / people=4 / rounding=ceil</text>
+  <text x="380" y="167" text-anchor="middle" fill="#e67e22" font-size="10" font-weight="bold">POST /memo/new/ HTTP/1.1</text>
+  <text x="380" y="182" text-anchor="middle" fill="#c2410c" font-size="10">Body: title=買い物リスト / category=2 / content=牛乳、卵</text>
 
   <circle cx="380" cy="123" r="11" fill="#e67e22"/>
   <text x="380" y="127" text-anchor="middle" fill="white" font-size="10" font-weight="bold">1</text>
@@ -43,13 +43,13 @@
   <!-- STEP 2: 302 -->
   <rect x="20"  y="210" width="155" height="52" fill="white" rx="7" stroke="#4A90D9" stroke-width="1.5"/>
   <text x="97"  y="230" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">302を受け取る</text>
-  <text x="97"  y="247" text-anchor="middle" fill="#666" font-size="10">/result へ移動せよ</text>
+  <text x="97"  y="247" text-anchor="middle" fill="#666" font-size="10">/ へ移動せよ</text>
   <text x="97"  y="258" text-anchor="middle" fill="#666" font-size="10">→ 自動でGETを送る</text>
 
   <rect x="585" y="210" width="155" height="52" fill="#fef9c3" rx="7" stroke="#f59e0b" stroke-width="2"/>
   <text x="662" y="230" text-anchor="middle" fill="#92400e" font-size="11" font-weight="bold">302を返す</text>
   <text x="662" y="247" text-anchor="middle" fill="#92400e" font-size="10">「このURLへ移動して」</text>
-  <text x="662" y="258" text-anchor="middle" fill="#b45309" font-size="10">Location: /result</text>
+  <text x="662" y="258" text-anchor="middle" fill="#b45309" font-size="10">Location: /</text>
 
   <!-- Arrow 302 ← (right to left) -->
   <line x1="580" y1="236" x2="177" y2="236" stroke="#8e44ad" stroke-width="2.5" marker-end="url(#arr)"/>
@@ -57,14 +57,14 @@
 
   <rect x="200" y="270" width="360" height="38" fill="#f5eeff" rx="6" stroke="#8e44ad" stroke-width="1.2"/>
   <text x="380" y="285" text-anchor="middle" fill="#8e44ad" font-size="10" font-weight="bold">HTTP/1.1 302 Found</text>
-  <text x="380" y="300" text-anchor="middle" fill="#6b21a8" font-size="10">Location: /result　（移動先URLをヘッダで指定）</text>
+  <text x="380" y="300" text-anchor="middle" fill="#6b21a8" font-size="10">Location: /　（移動先URLをヘッダで指定）</text>
 
   <circle cx="380" cy="236" r="11" fill="#8e44ad"/>
   <text x="380" y="240" text-anchor="middle" fill="white" font-size="10" font-weight="bold">2</text>
 
   <!-- STEP 3: GET -->
   <rect x="20"  y="325" width="155" height="46" fill="white" rx="7" stroke="#4A90D9" stroke-width="1.5"/>
-  <text x="97"  y="345" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">/result へGET送信</text>
+  <text x="97"  y="345" text-anchor="middle" fill="#333" font-size="11" font-weight="bold">/ へGET送信</text>
   <text x="97"  y="362" text-anchor="middle" fill="#666" font-size="10">自動的に行われる</text>
 
   <rect x="585" y="325" width="155" height="46" fill="white" rx="7" stroke="#5cb85c" stroke-width="1.5"/>
@@ -76,7 +76,7 @@
   <text x="280" y="341" text-anchor="middle" fill="#2563eb" font-size="10" font-weight="bold">→ リクエスト</text>
 
   <rect x="200" y="377" width="360" height="38" fill="#eff6ff" rx="6" stroke="#2563eb" stroke-width="1.2"/>
-  <text x="380" y="392" text-anchor="middle" fill="#2563eb" font-size="10" font-weight="bold">GET /result HTTP/1.1</text>
+  <text x="380" y="392" text-anchor="middle" fill="#2563eb" font-size="10" font-weight="bold">GET / HTTP/1.1</text>
   <text x="380" y="407" text-anchor="middle" fill="#1d4ed8" font-size="10">Body なし　（URLのみのリクエスト）</text>
 
   <circle cx="380" cy="348" r="11" fill="#2563eb"/>
@@ -85,7 +85,7 @@
   <!-- STEP 4: 200 OK -->
   <rect x="20"  y="432" width="155" height="46" fill="#f0fdf4" rx="7" stroke="#22c55e" stroke-width="1.5"/>
   <text x="97"  y="452" text-anchor="middle" fill="#166534" font-size="11" font-weight="bold">画面を表示する</text>
-  <text x="97"  y="469" text-anchor="middle" fill="#166534" font-size="10">1人あたり：875円 ✅</text>
+  <text x="97"  y="469" text-anchor="middle" fill="#166534" font-size="10">メモ一覧 ✅</text>
 
   <rect x="585" y="432" width="155" height="46" fill="#f0fdf4" rx="7" stroke="#22c55e" stroke-width="1.5"/>
   <text x="662" y="452" text-anchor="middle" fill="#166534" font-size="11" font-weight="bold">200 OKを返す</text>
@@ -97,7 +97,7 @@
 
   <rect x="200" y="484" width="360" height="38" fill="#f0fdf4" rx="6" stroke="#22c55e" stroke-width="1.2"/>
   <text x="380" y="499" text-anchor="middle" fill="#16a34a" font-size="10" font-weight="bold">HTTP/1.1 200 OK</text>
-  <text x="380" y="514" text-anchor="middle" fill="#166534" font-size="10">Body: &lt;html&gt; 1人あたり 875円 &lt;/html&gt;</text>
+  <text x="380" y="514" text-anchor="middle" fill="#166534" font-size="10">Body: &lt;html&gt; メモ一覧のページ &lt;/html&gt;</text>
 
   <circle cx="380" cy="455" r="11" fill="#22c55e"/>
   <text x="380" y="459" text-anchor="middle" fill="white" font-size="10" font-weight="bold">4</text>

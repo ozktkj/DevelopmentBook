@@ -1,0 +1,28 @@
+<svg viewBox="0 0 340 250" width="340" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif">
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="338" height="248" fill="white" stroke="#374151" stroke-width="1.5"/>
+
+  <!-- Header（未ログインのためログアウトボタンなし） -->
+  <rect x="1" y="1" width="338" height="36" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+  <text x="16" y="24" fill="#374151" font-size="13">メモ帳 › ログイン</text>
+
+  <!-- Error message area -->
+  <rect x="12" y="46" width="316" height="22" fill="none" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="170" y="61" text-anchor="middle" fill="#9ca3af" font-size="10">（ログイン失敗時のエラーメッセージ表示欄）</text>
+
+  <!-- Username -->
+  <text x="16" y="88" fill="#374151" font-size="12">ユーザー名</text>
+  <rect x="12" y="95" width="316" height="28" fill="none" stroke="#374151" stroke-width="1"/>
+
+  <!-- Password -->
+  <text x="16" y="144" fill="#374151" font-size="12">パスワード</text>
+  <rect x="12" y="151" width="316" height="28" fill="none" stroke="#374151" stroke-width="1"/>
+  <text x="24" y="170" fill="#9ca3af" font-size="12">••••••••</text>
+
+  <!-- Login button -->
+  <rect x="254" y="194" width="74" height="22" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+  <text x="291" y="209" text-anchor="middle" fill="#374151" font-size="11">ログイン</text>
+
+  <!-- Screen label -->
+  <text x="170" y="242" text-anchor="middle" fill="#9ca3af" font-size="10">ログイン画面</text>
+</svg>

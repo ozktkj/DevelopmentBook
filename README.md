@@ -11,13 +11,14 @@
 | `用語解説・仕組みの説明` | 用語集・Web アプリ・HTTP の仕組み解説 |
 | `01_要件定義` | 要件定義を自分で考えて書くワークシート |
 | `要件定義模範例` | 要件定義の模範例（振り返り用） |
-| `02_基本設計` | 基本設計（画面・DB・API）ワークシート |
+| `02_基本設計` | 基本設計（画面・DB・URL）ワークシート |
 | `基本設計模範例` | 基本設計の模範例（振り返り用） |
 | `03_詳細設計` | 詳細設計ワークシート |
 | `詳細設計模範例` | 詳細設計の模範例（振り返り用） |
 | `04_テスト` | テスト種別・テストケース設計・テスト仕様書・バグ管理のワークシート |
 | `テスト模範例` | テストの模範例（振り返り用） |
 | `付録_Markdown記法` | Markdown 記法一覧と設計書向けパターン集 |
+| `補足_コード例` | 模範例から参照される実装コード例（設計後の参考） |
 
 > **注意：** `教材_統合版.md` は上記ファイルを結合した確認・評価用ファイルです。  
 > 原稿は各mdファイルであり、編集は各ファイルに対して行います。
@@ -38,6 +39,7 @@
 10. 04_テスト.md
 11. テスト模範例.md
 12. 付録_Markdown記法.md
+13. 補足_コード例.md
 
 ファイル間の区切り：
 
@@ -49,7 +51,7 @@
 
 各ドキュメントに埋め込まれている図解用の画像です。
 
-`waterfall_flow.svg` / `v_model.svg` / `agile_cycle.svg` / `system_architecture.svg` / `webapp_flow.svg` / `folder_structure.svg` / `flash_message.svg` / `request_response.svg` / `redirect.svg` / `prg_pattern.svg` / `screen_transition.svg` / `wireframe_list.svg` / `wireframe_new.svg` / `wireframe_detail.svg` / `wireframe_edit.svg`
+`waterfall_flow.svg` / `v_model.svg` / `agile_cycle.svg` / `system_architecture.svg` / `webapp_flow.svg` / `folder_structure.svg` / `flash_message.svg` / `request_response.svg` / `redirect.svg` / `prg_pattern.svg` / `screen_transition.svg` / `er_diagram.svg` / `wireframe_login.svg` / `wireframe_list.svg` / `wireframe_new.svg` / `wireframe_detail.svg` / `wireframe_edit.svg`
 
 ---
 
